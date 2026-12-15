@@ -210,6 +210,7 @@ LLMs as agents: planning, tool calling, multi-step execution.
 - [ScienceQA](https://github.com/lupantech/ScienceQA) — Multimodal science QA.
 - [LAB-Bench](https://github.com/Future-House/LAB-Bench) — Biology research agent benchmark.
 - [ChemBench](https://github.com/lamalab-org/chembench) — Chemistry benchmark.
+- [GridCheck](https://github.com/erangeles/gridcheck) — Tests generator sizing under single-line outages on 12 synthetic networks with an exact, executable grader.
 
 ## Evaluation Frameworks
 
