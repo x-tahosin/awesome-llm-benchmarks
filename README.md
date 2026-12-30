@@ -134,6 +134,7 @@ LLMs as agents: planning, tool calling, multi-step execution.
 - [AgentBench](https://github.com/THUDM/AgentBench) — Multi-domain agent evaluation (8 environments).
 - [GAIA](https://huggingface.co/spaces/gaia-benchmark/leaderboard) — General AI Assistants benchmark (HuggingFace).
 - [GAIA-2](https://github.com/meta-agent-2/gaia-2) — Successor with refreshed unseen tasks.
+- [AICC Bench](https://arxiv.org/abs/2612.30293) — Tests whether full-duplex voice agents search when earlier evidence is insufficient and speak the correct answer by a deadline.
 - [τ-bench / tau-bench](https://github.com/sierra-research/tau-bench) — Tool-agent-user interaction benchmark (Sierra).
 - [TAU-bench](https://github.com/sierra-research/tau-bench) — User-agent dialogue benchmark.
 - [WebArena](https://github.com/web-arena-x/webarena) — Realistic web environment for agents.
